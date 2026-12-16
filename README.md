@@ -1,6 +1,6 @@
 # Smart Roster Management System
 
-**Live app:** PASTE_URL_HERE
+**Live app:** https://mawheba-smart-roster.streamlit.app/
 
 ## Run locally
     pip install -r requirements.txt
