@@ -8,7 +8,7 @@
 No API keys or secrets are needed, so there is no `.env.example`.
 
 ## Approach note
-Python, Streamlit, Pandas and SQLite. All code is in `app.py`: sample data, database, scheduler, validator, UI. The scheduler is deterministic and rule-based, so every decision can be explained and tested.
+Python, Streamlit, Pandas, SQLite and AI assistance. All code is in `app.py`: sample data, database, scheduler, validator, UI. The scheduler is deterministic and rule-based, so every decision can be explained and tested.
 
 ## Assumptions
 - One weekly off per week; at most 6 working days in a row.
